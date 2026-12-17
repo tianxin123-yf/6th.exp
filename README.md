@@ -43,10 +43,41 @@ Inception‑v3 预训练模型是在 ImageNet 彩色数据集训练，要求输�
 3. 每轮结束计算测试集平均损失、测试集分类准确率；保存每一轮指标到列表，打印 epoch 编号、测试损失、测试准确率。
 <img width="1462" height="1126" alt="image" src="https://github.com/user-attachments/assets/32293fab-cc11-41f5-9a89-0ec438f23f3e" />
 
+2.5可视化训练
+代码：
+plt.figure(figsize=(10,4))
+## Loss 曲线
+plt.subplot(1,2,1)
+
+plt.plot(losses, marker='o')
+
+plt.title("Test Loss Curve")
+
+plt.xlabel("Epoch")
+
+plt.ylabel("Loss")
+## Accuracy 曲线
+plt.subplot(1,2,2)
+
+plt.plot(accs, marker='o')
+
+plt.title("Test Accuracy Curve")
+
+plt.xlabel("Epoch")
+
+plt.ylabel("Accuracy")
+
+plt.tight_layout()
+
+plt.savefig("res/1.png")
+
+plt.show()
 ### 三、实验结果和分析
 
 实验结果：
   <img width="1184" height="408" alt="image" src="https://github.com/user-attachments/assets/2d3aa421-56cc-4645-8840-67ddfe76a943" />
+可视化训练结果：
+<img width="1352" height="522" alt="image" src="https://github.com/user-attachments/assets/d36ec30a-4ae7-4269-8ce4-a5168bad0307" />
 
 实验分析：
 1. **整体趋势分析**
